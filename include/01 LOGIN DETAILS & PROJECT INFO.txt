@@ -1,0 +1,19 @@
+
+
+
+**Employee Login Details** 
+
+Username: team
+Password: 123
+
+Username: mateen
+Password: 123
+
+Username: manager
+Password: 123
+
+**Admin Login Details**
+
+Username: admin
+Password: admin123
+
